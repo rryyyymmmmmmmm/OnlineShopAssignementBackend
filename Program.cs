@@ -10,6 +10,11 @@ using OnlineShopAssignement.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
+// ── External local configuration (gitignored) ─────────────────────────────────
+// appsettings.Local.json overrides appsettings.json and is never committed.
+// Copy appsettings.Local.json.example → appsettings.Local.json and fill in your credentials.
+builder.Configuration.AddJsonFile("appsettings.Local.json", optional: true, reloadOnChange: true);
+
 // ── Database ─────────────────────────────────────────────────────────────────
 var connectionString = builder.Configuration.GetConnectionString("MariaDb")
     ?? throw new InvalidOperationException("Missing 'ConnectionStrings:MariaDb' in configuration.");

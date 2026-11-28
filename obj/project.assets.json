@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net10.0": {
       "BCrypt.Net-Next/4.2.0": {
@@ -872,29 +872,37 @@
     ]
   },
   "packageFolders": {
-    "/home/rym/.nuget/packages/": {}
+    "C:\\Users\\Rym\\.nuget\\packages\\": {},
+    "D:\\VisualStudio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/rym/Documents/RSE/SysNetAdmin/OnlineShopAssignement/OnlineShopAssignement.csproj",
+      "projectUniqueName": "C:\\Users\\Rym\\Desktop\\RSE\\SysNetAdmin\\OnlineShopAssignementBackend\\OnlineShopAssignement.csproj",
       "projectName": "OnlineShopAssignement",
-      "projectPath": "/home/rym/Documents/RSE/SysNetAdmin/OnlineShopAssignement/OnlineShopAssignement.csproj",
-      "packagesPath": "/home/rym/.nuget/packages/",
-      "outputPath": "/home/rym/Documents/RSE/SysNetAdmin/OnlineShopAssignement/obj/",
+      "projectPath": "C:\\Users\\Rym\\Desktop\\RSE\\SysNetAdmin\\OnlineShopAssignementBackend\\OnlineShopAssignement.csproj",
+      "packagesPath": "C:\\Users\\Rym\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Rym\\Desktop\\RSE\\SysNetAdmin\\OnlineShopAssignementBackend\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "D:\\VisualStudio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
-        "/home/rym/.nuget/NuGet/NuGet.Config"
+        "C:\\Users\\Rym\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
       ],
       "sources": {
-        "/usr/lib/dotnet/library-packs": {},
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net10.0": {
+          "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {}
         }
@@ -909,10 +917,11 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.100"
+      "SdkAnalysisLevel": "10.0.300"
     },
     "frameworks": {
       "net10.0": {
+        "framework": "net10.0",
         "targetAlias": "net10.0",
         "dependencies": {
           "BCrypt.Net-Next": {
@@ -955,7 +964,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/10.0.115/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

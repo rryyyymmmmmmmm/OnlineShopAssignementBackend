@@ -1,0 +1,5 @@
+{
+  "ConnectionStrings": {
+    "MariaDb": "Server=localhost;Port=3306;Database=online_shop;User=root;Password=YOUR_PASSWORD_HERE;"
+  }
+}
